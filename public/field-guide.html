@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLACK INK — Claude Field Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: #0A0A0A; color: #F5F5F5; padding: 2rem; max-width: 800px; margin: 0 auto; }
+    h1, h2 { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.05em; color: #FFD700; }
+    h1 { font-size: 2.5rem; margin-bottom: 0.25rem; }
+    .tagline { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.2em; color: #FFD700; margin-bottom: 2rem; }
+    h2 { font-size: 1.5rem; margin: 1.5rem 0 0.75rem; border-bottom: 1px solid #FFD70033; padding-bottom: 0.25rem; }
+    p, li { font-size: 0.9rem; line-height: 1.6; color: #F5F5F5cc; }
+    ul { margin-left: 1.25rem; margin-bottom: 1rem; }
+    pre { background: #141414; border: 1px solid #FFD70044; padding: 1rem; border-radius: 6px; font-size: 0.8rem; white-space: pre-wrap; margin: 0.5rem 0 1rem; }
+    .footer { margin-top: 2rem; font-size: 0.7rem; color: #888; text-align: center; }
+    @media print { body { padding: 1cm; } }
+  </style>
+</head>
+<body>
+  <p class="tagline">Equip Your Superpower</p>
+  <h1>BLACK INK — Claude Field Guide</h1>
+  <p style="margin-top:0.5rem;margin-bottom:1.5rem;">Quick-reference prompt cheat sheet for consulting Superheroes.</p>
+
+  <h2>Prompt Anatomy</h2>
+  <ul>
+    <li><strong>Role</strong> — Who Claude is (e.g., senior BLACK INK consultant)</li>
+    <li><strong>Task</strong> — One clear deliverable</li>
+    <li><strong>Context</strong> — Audience, situation, redacted samples</li>
+    <li><strong>Format</strong> — Bullets, email, table, slide list</li>
+    <li><strong>Constraints</strong> — Length, tone, what to avoid</li>
+  </ul>
+
+  <h2>Client Email</h2>
+  <pre>You are a senior consultant at BLACK INK. Draft a professional client email.
+Context: [client, purpose, tone]
+Key points: [bullets]
+Constraints: Under 200 words, clear subject line, specific next step.</pre>
+
+  <h2>Meeting Notes</h2>
+  <pre>Summarize these notes: (1) 3-sentence exec summary (2) decisions (3) action items with owners.
+Notes: [paste]</pre>
+
+  <h2>Research Brief</h2>
+  <pre>One-page brief on [TOPIC]: situation, landscape, 3–5 implications, next steps.
+Audience: [role]. Prioritize clarity; 24-hour turnaround tone.</pre>
+
+  <h2>Slide Outline</h2>
+  <pre>12–15 slide outline for [CLIENT] on [TOPIC]. Per slide: title, 3 bullets, 1 speaker note.
+Arc: problem → insight → recommendation → roadmap → ask.</pre>
+
+  <h2>Hero Code vs Rookie Mistakes</h2>
+  <ul>
+    <li>✓ Specific role, format, length</li>
+    <li>✓ Iterate: shorter, more executive, add risks</li>
+    <li>✗ One-word prompts</li>
+    <li>✗ Confidential / unreleased data in prompts</li>
+  </ul>
+
+  <h2>Links</h2>
+  <ul>
+    <li>Claude app: claude.ai</li>
+    <li>Documentation: docs.claude.ai</li>
+  </ul>
+
+  <p class="footer">BLACK INK Internal Training · Equip Your Superpower</p>
+</body>
+</html>
