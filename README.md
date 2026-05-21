@@ -25,7 +25,7 @@ Open [http://localhost:5173](http://localhost:5173).
 
 ## Anthropic API (Live Demo in The Vault)
 
-The **Talk to Your Ally** widget calls the Anthropic Messages API (`claude-sonnet-4-20250514`, `max_tokens: 1000`).
+The **Talk to Your Ally** widget calls the Anthropic Messages API (`claude-sonnet-4-6`, `max_tokens: 1000`).
 
 1. Copy the example env file:
 

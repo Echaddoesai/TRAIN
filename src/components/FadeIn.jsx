@@ -8,6 +8,13 @@ export default function FadeIn({ children, className = '', delay = 0 }) {
     const el = ref.current;
     if (!el) return;
 
+    // If already in viewport on mount, reveal without waiting for scroll
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight) {
+      const t = setTimeout(() => setVisible(true), delay);
+      return () => clearTimeout(t);
+    }
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -15,12 +22,12 @@ export default function FadeIn({ children, className = '', delay = 0 }) {
           observer.disconnect();
         }
       },
-      { threshold: 0.12 }
+      { threshold: 0.08 }
     );
 
     observer.observe(el);
     return () => observer.disconnect();
-  }, []);
+  }, [delay]);
 
   return (
     <div
@@ -28,7 +35,6 @@ export default function FadeIn({ children, className = '', delay = 0 }) {
       className={`transition-all duration-700 ease-out ${
         visible ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'
       } ${className}`}
-      style={{ transitionDelay: `${delay}ms` }}
     >
       {children}
     </div>
